@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy 3D",
+  "description": "Interaktiv 3D Quyosh tizimi va koinot tadqiqoti platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
